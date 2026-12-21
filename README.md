@@ -25,13 +25,12 @@
 | Folder | Strategy Vertical | Primary Artefact | Status |
 | :--- | :--- | :--- | :--- |
 | `01-problem-framing/` | Hypothesis-Driven Problem Solving | Decision statement, MECE issue tree (Mermaid), hypothesis log | Complete |
-| `02-quantitative-and-kpis/` | Quantitative Analysis & Data | KPI tree, operational friction & settlement analysis | Planned |
-| `03-financial-model/` | Financial Modelling & Business Case | Python scenario engine + 7-tab Excel workbook + sensitivity charts | Planned |
-| `04-market-and-competitors/` | Qualitative, Market & Competitor Analysis | PESTLE, Five Forces, regulatory analysis, competitor matrix CSV | Planned |
-| `05-synthesis-and-options/` | Synthesis & Strategic Recommendations | Finding-Insight-Implication-Action table, weighted options matrix | Planned |
-| `06-executive-deck/` | Executive Communication | 10-slide conclusion-led Board Decision Deck (PDF) | Planned |
-| `07-ai-governance-and-prompts/` | AI Orchestration & Quality Control | Structured prompt log + 11-point verification checklist | Planned |
-
+| `02-quantitative-and-kpis/` | Quantitative Analysis & Data | KPI tree, definition dictionary & operational baseline | Complete |
+| `03-financial-model/` | Financial Modelling & Business Case | Reproducible Python 3-year scenario engine (Base / Upside / Downside) | Complete |
+| `04-market-and-competitors/` | Qualitative, Market & Competitor Analysis | PESTLE, Five Forces & 2026 regulatory assessment | Complete |
+| `05-synthesis-and-options/` | Synthesis & Strategic Recommendations | Finding-Insight-Implication-Action table, weighted options matrix | Complete |
+| `06-executive-deck/` | Executive Communication | 10-slide conclusion-led Board Decision Deck storyline | Complete |
+| `07-ai-governance-and-prompts/` | AI Orchestration & Quality Control | AI disclosure & 11-point verification checklist | Complete |
 ---
 
 ## AI Disclosure & Author Role
